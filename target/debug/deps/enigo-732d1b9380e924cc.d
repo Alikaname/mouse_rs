@@ -1,0 +1,12 @@
+/home/ali/rust/mouse/target/debug/deps/enigo-732d1b9380e924cc.d: /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/lib.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/agent.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/mod.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/x11rb.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/keymap.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/keycodes.rs
+
+/home/ali/rust/mouse/target/debug/deps/libenigo-732d1b9380e924cc.rlib: /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/lib.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/agent.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/mod.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/x11rb.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/keymap.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/keycodes.rs
+
+/home/ali/rust/mouse/target/debug/deps/libenigo-732d1b9380e924cc.rmeta: /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/lib.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/agent.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/mod.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/x11rb.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/keymap.rs /home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/keycodes.rs
+
+/home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/lib.rs:
+/home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/agent.rs:
+/home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/mod.rs:
+/home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/x11rb.rs:
+/home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/linux/keymap.rs:
+/home/ali/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/enigo-0.6.1/src/keycodes.rs:
